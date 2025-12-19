@@ -1,0 +1,69 @@
+/* Reset basic spacing */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f9f9;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    background-color: #2c7be5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #e6f0ff;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #a4e52cff;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main sections */
+section {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Section headings */
+h2 {
+    color: #2ce5d6ff;
+}
+
+/* Lists */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* Images */
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3ee5ff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
